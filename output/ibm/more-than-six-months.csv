@@ -1,0 +1,59 @@
+ID,Title,Rating,Difficulty
+3145,Find Products of Elements of Big Array,2859.2593177291,Hard
+3130,Find All Possible Stable Binary Arrays II,2824.7020346271,Hard
+2071,Maximum Number of Tasks You Can Assign,2648.1748409542,Hard
+1012,Numbers With Repeated Digits,2230.1673059455,Hard
+2972,Count the Number of Incremovable Subarrays II,2152.8032001597,Hard
+1888,Minimum Number of Flips to Make the Binary String Alternating,2005.5862669078,Medium
+2602,Minimum Operations to Make All Array Elements Equal,1903.1973989877,Medium
+2598,Smallest Missing Non-negative Integer After Operations,1845.6611654401,Medium
+1834,Single-Threaded CPU,1797.7466000366,Medium
+2134,Minimum Swaps to Group All 1's Together II,1748.4522689101,Medium
+2406,Divide Intervals Into Minimum Number of Groups,1713.3954468582,Medium
+767,Reorganize String,1681.3263732456,Medium
+2571,Minimum Operations to Reduce an Integer to 0,1649.2000410344,Medium
+1319,Number of Operations to Make Network Connected,1633.1372577433,Medium
+2580,Count Ways to Group Overlapping Ranges,1631.5850830561,Medium
+2438,Range Product Queries of Powers,1609.7858209851,Medium
+3107,Minimum Operations to Make Median of Array Equal to K,1604.9805572557,Medium
+926,Flip String to Monotone Increasing,1601.511760532,Medium
+2461,Maximum Sum of Distinct Subarrays With Length K,1552.8935571247,Medium
+3096,Minimum Levels to Gain More Points,1500.9381282198,Medium
+1208,Get Equal Substrings Within Budget,1496.9128643588,Medium
+3175,Find The First Player to win K Games in a Row,1488.4453801606,Medium
+2904,Shortest and Lexicographically Smallest Beautiful String,1483.3041242255,Medium
+2914,Minimum Number of Changes to Make Binary String Beautiful,1479.6908339113,Medium
+2038,Remove Colored Pieces if Both Neighbors are the Same Color,1467.7383709213,Medium
+1910,Remove All Occurrences of a Substring,1460.9105672071,Medium
+3147,Taking Maximum Energy From the Mystic Dungeon,1460.3224820858,Medium
+3223,Minimum Length of String After Operations,1445.1047404573,Medium
+2559,Count Vowel Strings in Ranges,1435.0179887342,Medium
+2451,Odd String Difference,1406.1279714442,Easy
+2734,Lexicographically Smallest String After Substring Operation,1405.123188264,Medium
+1529,Bulb Switcher IV,1392.6601629182,Medium
+2614,Prime In Diagonal,1375.4261931199,Easy
+2433,Find The Original Array of Prefix Xor,1366.6789652398,Medium
+1974,Minimum Time to Type Word Using Special Typewriter,1364.154859918,Easy
+2390,Removing Stars From a String,1347.8521638635,Medium
+1395,Count Number of Teams,1343.628913055,Medium
+2587,Rearrange Array to Maximize Prefix Score,1336.7830451625,Medium
+2506,Count Pairs Of Similar Strings,1335.4613368501,Easy
+2491,Divide Players Into Teams of Equal Skill,1323.1893756783,Medium
+1710,Maximum Units on a Truck,1309.8100518373,Easy
+2545,Sort the Students by Their Kth Score,1294.0257382852,Medium
+1481,Least Number of Unique Integers after K Removals,1284.3625733813,Medium
+2696,Minimum String Length After Removing Substrings,1282.3870247003,Easy
+2432,The Employee That Worked on the Longest Task,1266.7001363197,Easy
+3159,Find Occurrences of an Element in an Array,1262.9248376352,Medium
+2562,Find the Array Concatenation Value,1259.949137745,Easy
+3402,Minimum Operations to Make Columns Strictly Increasing,1245.8337430135,Easy
+832,Flipping an Image,1243.1009943284,Easy
+1492,The kth Factor of n,1231.999241335,Medium
+844,Backspace String Compare,1227.7906887239,Easy
+1413,Minimum Value to Get Positive Step by Step Sum,1212.2309421538,Easy
+3295,Report Spam Message,1198.9144299059,Medium
+1200,Minimum Absolute Difference,1198.5705825982,Easy
+1768,Merge Strings Alternately,1166.5264284193,Easy
+2455,Average Value of Even Numbers That Are Divisible by Three,1151.2537511408,Easy
+3024,Type of Triangle,1134.7862697576,Easy
+1470,Shuffle the Array,1120.698183624,Easy

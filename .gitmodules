@@ -1,0 +1,6 @@
+[submodule "leetcode_problem_rating"]
+	path = leetcode_problem_rating
+	url = git@github.com:zerotrac/leetcode_problem_rating.git
+[submodule "leetcode-companywise-interview-questions"]
+	path = leetcode-companywise-interview-questions
+	url = git@github.com:snehasishroy/leetcode-companywise-interview-questions.git

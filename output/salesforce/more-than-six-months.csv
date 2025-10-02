@@ -1,0 +1,55 @@
+ID,Title,Rating,Difficulty
+1659,Maximize Grid Happiness,2655.2178711909,Hard
+2954,Count the Number of Infection Sequences,2644.8498152558,Hard
+3197,Find the Minimum Area to Cover All Ones II,2540.7699757179,Hard
+2035,Partition Array Into Two Arrays to Minimize Sum Difference,2489.6652421066,Hard
+3399,Smallest Substring With Identical Characters II,2375.9062896615,Hard
+3398,Smallest Substring With Identical Characters I,2301.2455211629,Hard
+3193,Count the Number of Inversions,2266.3248398876,Hard
+2484,Count Palindromic Subsequences,2223.1762282199,Hard
+2025,Maximum Number of Ways to Partition an Array,2217.8090802563,Hard
+3171,Find Subarray With Bitwise AND Closest to K,2162.6859814587,Hard
+1718,Construct the Lexicographically Largest Valid Sequence,2080.0425875741,Medium
+2866,Beautiful Towers II,2071.6322841217,Medium
+895,Maximum Frequency Stack,2027.8772739639,Hard
+1032,Stream of Characters,1970.4608098164,Hard
+1552,Magnetic Force Between Two Balls,1919.7433862082,Medium
+2296,Design a Text Editor,1911.8282317986,Hard
+780,Reaching Points,1897.3309169423,Hard
+1326,Minimum Number of Taps to Open to Water a Garden,1885.0178370385,Hard
+2008,Maximum Earnings From Taxi,1871.8245218615,Medium
+924,Minimize Malware Spread,1868.9146755896,Hard
+1297,Maximum Number of Occurrences of a Substring,1748.1523771585,Medium
+2563,Count the Number of Fair Pairs,1720.7470612766,Medium
+792,Number of Matching Subsequences,1695.3076664977,Medium
+767,Reorganize String,1681.3263732456,Medium
+863,All Nodes Distance K in Binary Tree,1663.1853149056,Medium
+1268,Search Suggestions System,1573.4042963622,Medium
+2592,Maximize Greatness of an Array,1569.1579260438,Medium
+1283,Find the Smallest Divisor Given a Threshold,1541.7840320661,Medium
+865,Smallest Subtree with all the Deepest Nodes,1534.325005151,Medium
+2865,Beautiful Towers I,1519.2070276362,Medium
+3200,Maximum Height of a Triangle,1451.1091190361,Easy
+831,Masking Personal Information,1450.5787293419,Medium
+1701,Average Waiting Time,1436.3892315914,Medium
+994,Rotting Oranges,1432.9051050881,Medium
+2957,Remove Adjacent Almost-Equal Characters,1429.9599761889,Medium
+1315,Sum of Nodes with Even-Valued Grandparent,1426.948379305,Medium
+2946,Matrix Similarity After Cyclic Shifts,1405.8442434352,Easy
+2966,Divide Array Into Arrays With Max Difference,1395.9639246414,Medium
+1010,Pairs of Songs With Total Durations Divisible by 60,1377.1913915125,Medium
+2515,Shortest Distance to Target String in a Circular Array,1367.0197235097,Easy
+2231,Largest Number After Digit Swaps by Parity,1365.2269076492,Easy
+3195,Find the Minimum Area to Cover All Ones I,1348.4963445871,Medium
+1710,Maximum Units on a Truck,1309.8100518373,Easy
+1451,Rearrange Words in a Sentence,1309.3113721825,Medium
+1051,Height Checker,1303.0179795942,Easy
+1381,Design a Stack With Increment Operation,1285.9726675488,Medium
+2068,Check Whether Two Strings are Almost Equivalent,1273.0588534723,Easy
+1150,Check If a Number Is Majority Element in a Sorted Array,1249.9947800752,Easy
+2016,Maximum Difference Between Increasing Elements,1246.0141927368,Easy
+1492,The kth Factor of n,1231.999241335,Medium
+973,K Closest Points to Origin,1213.8073621345,Medium
+1200,Minimum Absolute Difference,1198.5705825982,Easy
+1046,Last Stone Weight,1172.6819789183,Easy
+1290,Convert Binary Number in a Linked List to Integer,1151.3534799042,Easy

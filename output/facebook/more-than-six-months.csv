@@ -1,0 +1,432 @@
+ID,Title,Rating,Difficulty
+2060,Check if an Original String Exists Given Two Encoded Strings,2803.7652028979,Hard
+3165,Maximum Sum of Subsequence With Non-adjacent Elements,2697.6486586982,Hard
+2097,Valid Arrangement of Pairs,2650.8996457642,Hard
+2281,Sum of Total Strength of Wizards,2621.1208072273,Hard
+2014,Longest Subsequence Repeated k Times,2558.3297484354,Hard
+3234,Count the Number of Substrings With Dominant Ones,2556.9955924939,Medium
+3161,Block Placement Queries,2513.0284514744,Hard
+2035,Partition Array Into Two Arrays to Minimize Sum Difference,2489.6652421066,Hard
+2289,Steps to Make Array Non-decreasing,2481.8722909195,Medium
+1040,Moving Stones Until Consecutive II,2455.8244137907,Medium
+1928,Minimum Cost to Reach Destination in Time,2413.3969129689,Hard
+3272,Find the Count of Good Integers,2382.24900347,Hard
+2468,Split Message Based on Limit,2381.6019709166,Hard
+2940,Find Building Where Alice and Bob Can Meet,2327.4743300299,Hard
+3405,Count the Number of Arrays with K Matching Adjacent Elements,2309.7881448766,Hard
+862,Shortest Subarray with Sum at Least K,2306.8472649456,Hard
+1498,Number of Subsequences That Satisfy the Given Sum Condition,2276.4233585631,Medium
+3068,Find the Maximum Sum of Node Values,2267.7081680968,Hard
+857,Minimum Cost to Hire K Workers,2259.6572191969,Hard
+1915,Number of Wonderful Substrings,2234.9191877602,Medium
+992,Subarrays with K Different Integers,2210.3503183571,Hard
+2081,Sum of k-Mirror Numbers,2209.8815936961,Hard
+1568,Minimum Number of Days to Disconnect Island,2208.5532172086,Hard
+1453,Maximum Number of Darts Inside of a Circular Dartboard,2201.8209584221,Hard
+786,K-th Smallest Prime Fraction,2168.7531235448,Medium
+2218,Maximum Value of K Coins From Piles,2157.5814371481,Hard
+2812,Find the Safest Path in a Grid,2153.5854429139,Medium
+959,Regions Cut By Slashes,2135.5738659086,Medium
+1439,Find the Kth Smallest Sum of a Matrix With Sorted Rows,2133.9592509012,Hard
+1579,Remove Max Number of Edges to Keep Graph Fully Traversable,2131.7917160422,Hard
+968,Binary Tree Cameras,2124.1329592058,Hard
+1944,Number of Visible People in a Queue,2104.9526046945,Hard
+778,Swim in Rising Water,2096.6201393558,Hard
+1976,Number of Ways to Arrive at Destination,2094.592426537,Medium
+2402,Meeting Rooms III,2092.8943149547,Hard
+2444,Count Subarrays With Fixed Bounds,2092.5366031561,Hard
+2751,Robot Collisions,2091.6474629767,Hard
+1639,Number of Ways to Form a Target String Given a Dictionary,2081.6909344021,Hard
+2560,House Robber IV,2081.1880297942,Medium
+1718,Construct the Lexicographically Largest Valid Sequence,2080.0425875741,Medium
+843,Guess the Word,2077.5054883516,Hard
+1368,Minimum Cost to Make at Least One Valid Path in a Grid,2068.806637566,Hard
+801,Minimum Swaps To Make Sequences Increasing,2066.0972575597,Hard
+2467,Most Profitable Path in a Tree,2053.354609292,Medium
+1371,Find the Longest Substring Containing Vowels in Even Counts,2040.539289037,Medium
+1590,Make Sum Divisible by P,2038.8592725467,Medium
+2116,Check if a Parentheses String Can Be Valid,2037.6527962599,Medium
+1140,Stone Game II,2034.9740902393,Medium
+2772,Apply Operations to Make All Array Elements Equal to Zero,2029.4024513478,Medium
+895,Maximum Frequency Stack,2027.8772739639,Hard
+1406,Stone Game III,2026.8957817007,Hard
+2597,The Number of Beautiful Subsets,2023.4303440211,Medium
+1353,Maximum Number of Events That Can Be Attended,2015.7291888336,Medium
+1092,Shortest Common Supersequence ,1976.7214151234,Hard
+907,Sum of Subarray Minimums,1975.5726300727,Medium
+3202,Find the Maximum Length of Valid Subsequence II,1973.9543553342,Medium
+1032,Stream of Characters,1970.4608098164,Hard
+1293,Shortest Path in a Grid with Obstacles Elimination,1967.3284576938,Hard
+815,Bus Routes,1964.3793590858,Hard
+802,Find Eventual Safe States,1962.3314335449,Medium
+2392,Build a Matrix With Conditions,1960.5517123728,Hard
+1463,Cherry Pickup II,1956.7059585934,Hard
+2516,Take K of Each Character From Left and Right,1947.8832856412,Medium
+1631,Path With Minimum Effort,1947.5013967785,Medium
+1482,Minimum Number of Days to Make m Bouquets,1945.5095833982,Medium
+1760,Minimum Limit of Balls in a Bag,1939.9323330472,Medium
+866,Prime Palindrome,1938.2224916289,Medium
+3133,Minimum Array End,1934.7806230835,Medium
+827,Making A Large Island,1933.9571917853,Hard
+996,Number of Squareful Arrays,1932.3730795204,Hard
+1574,Shortest Subarray to be Removed to Make Array Sorted,1931.7335479582,Medium
+1043,Partition Array for Maximum Sum,1916.0689858272,Medium
+1373,Maximum Sum BST in Binary Tree,1913.6704728453,Hard
+3356,Zero Array Transformation II,1913.4834168162,Medium
+1671,Minimum Number of Removals to Make Mountain Array,1912.8455659711,Hard
+780,Reaching Points,1897.3309169423,Hard
+3097,Shortest Subarray With OR at Least K II,1891.4136735248,Medium
+1255,Maximum Score Words Formed by Letters,1881.6810367589,Hard
+1106,Parsing A Boolean Expression,1880.4226853663,Hard
+752,Open the Lock,1877.5624603804,Medium
+1838,Frequency of the Most Frequent Element,1876.3611046625,Medium
+2008,Maximum Earnings From Taxi,1871.8245218615,Medium
+1616,Split Two Strings to Make Palindrome,1868.1914861381,Medium
+1334,Find the City With the Smallest Number of Neighbors at a Threshold Distance,1854.9547783559,Medium
+1514,Path with Maximum Probability,1846.4077077642,Medium
+3186,Maximum Total Damage With Spell Casting,1840.513952935,Medium
+995,Minimum Number of K Consecutive Bit Flips,1835.4868365659,Hard
+2034,Stock Price Fluctuation ,1831.9395911303,Medium
+980,Unique Paths III,1830.3165569278,Hard
+1095,Find in Mountain Array,1827.090740222,Hard
+934,Shortest Bridge,1825.770486008,Medium
+773,Sliding Puzzle,1815.1286459024,Hard
+2302,Count Subarrays With Score Less Than K,1808.3407696613,Hard
+2096,Step-By-Step Directions From a Binary Tree Node to Another,1804.5283324227,Medium
+1186,Maximum Subarray Sum with One Deletion,1799.4635458535,Medium
+1028,Recover a Tree From Preorder Traversal,1797.4917663632,Hard
+886,Possible Bipartition,1794.5827898448,Medium
+2381,Shifting Letters II,1793.3037316825,Medium
+2615,Sum of Distances,1793.3033536992,Medium
+1245,Tree Diameter,1792.076794537,Medium
+2192,All Ancestors of a Node in a Directed Acyclic Graph,1787.8550568757,Medium
+1497,Check If Array Pairs Are Divisible by k,1787.2310751136,Medium
+1312,Minimum Insertion Steps to Make a String Palindrome,1786.688543054,Hard
+787,Cheapest Flights Within K Stops,1786.4753467293,Medium
+983,Minimum Cost For Tickets,1786.3121598293,Medium
+894,All Possible Full Binary Trees,1784.2539813582,Medium
+1171,Remove Zero Sum Consecutive Nodes from Linked List,1782.3312212058,Medium
+1424,Diagonal Traverse II,1779.8364613072,Medium
+918,Maximum Sum Circular Subarray,1777.3786570233,Medium
+3164,Find the Number of Good Pairs II,1777.2275836051,Medium
+1146,Snapshot Array,1770.8924569497,Medium
+875,Koko Eating Bananas,1765.5654059263,Medium
+2462,Total Cost to Hire K Workers,1763.6404758359,Medium
+1541,Minimum Insertions to Balance a Parentheses String,1759.0197295594,Medium
+1216,Valid Palindrome III,1753.9062487685,Hard
+764,Largest Plus Sign,1753.4775753993,Medium
+2502,Design Memory Allocator,1745.5352025872,Medium
+1593,Split a String Into the Max Number of Unique Substrings,1739.5831401172,Medium
+2707,Extra Characters in a String,1735.8505509901,Medium
+889,Construct Binary Tree from Preorder and Postorder Traversal,1731.5555445321,Medium
+1014,Best Sightseeing Pair,1730.3052054913,Medium
+1011,Capacity To Ship Packages Within D Days,1725.4481937307,Medium
+1197,Minimum Knight Moves,1722.3088173214,Medium
+1239,Maximum Length of a Concatenated String with Unique Characters,1719.945199874,Medium
+1781,Sum of Beauty of All Substrings,1714.6960124182,Medium
+2406,Divide Intervals Into Minimum Number of Groups,1713.3954468582,Medium
+979,Distribute Coins in Binary Tree,1709.1461451873,Medium
+901,Online Stock Span,1708.8735585776,Medium
+826,Most Profit Assigning Work,1708.812923679,Medium
+1947,Maximum Compatibility Score Sum,1704.360891641,Medium
+958,Check Completeness of a Binary Tree,1702.8035923458,Medium
+2962,Count Subarrays Where Max Element Appears at Least K Times,1700.8505554268,Medium
+825,Friends Of Appropriate Ages,1697.0187705319,Medium
+2466,Count Ways To Build Good Strings,1694.4308657594,Medium
+2337,Move Pieces to Obtain a String,1693.4495728383,Medium
+1462,Course Schedule IV,1692.5884631801,Medium
+919,Complete Binary Tree Inserter,1690.9043557462,Medium
+1963,Minimum Number of Swaps to Make the String Balanced,1688.9209684568,Medium
+3043,Find the Length of the Longest Common Prefix,1688.6445178061,Medium
+950,Reveal Cards In Increasing Order,1686.4493679523,Medium
+1443,Minimum Time to Collect All Apples in a Tree,1682.8882177724,Medium
+767,Reorganize String,1681.3263732456,Medium
+2182,Construct String With Repeat Limit,1680.1353258588,Medium
+885,Spiral Matrix III,1678.3947690537,Medium
+853,Car Fleet,1678.1133886034,Medium
+974,Subarray Sums Divisible by K,1675.989407584,Medium
+987,Vertical Order Traversal of a Binary Tree,1675.9610355975,Hard
+1922,Count Good Numbers,1674.7986939472,Medium
+1438,Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit,1672.1678031263,Medium
+2033,Minimum Operations to Make a Uni-Value Grid,1671.9261598,Medium
+2593,Find Score of an Array After Marking All Elements,1665.1885910815,Medium
+2611,Mice and Cheese,1663.456591933,Medium
+863,All Nodes Distance K in Binary Tree,1663.1853149056,Medium
+3265,Count Almost Equal Pairs I,1661.0318170415,Medium
+2915,Length of the Longest Subsequence That Sums to Target,1658.8190087768,Medium
+1091,Shortest Path in Binary Matrix,1658.3474650806,Medium
+1249,Minimum Remove to Make Valid Parentheses,1657.1231739081,Medium
+1004,Max Consecutive Ones III,1655.6433885989,Medium
+1155,Number of Dice Rolls With Target Sum,1653.7337081336,Medium
+750,Number Of Corner Rectangles,1651.5845871727,Medium
+1367,Linked List in Binary Tree,1649.9728054796,Medium
+1358,Number of Substrings Containing All Three Characters,1646.1943237127,Medium
+2226,Maximum Candies Allocated to K Children,1646.1765343383,Medium
+3371,Identify the Largest Outlier in an Array,1643.7450467383,Medium
+1926,Nearest Exit from Entrance in Maze,1638.3134093066,Medium
+838,Push Dominoes,1638.1281256708,Medium
+1386,Cinema Seat Allocation,1636.6877598712,Medium
+1053,Previous Permutation With One Swap,1633.1789521619,Medium
+1319,Number of Operations to Make Network Connected,1633.1372577433,Medium
+785,Is Graph Bipartite?,1624.9775945043,Medium
+916,Word Subsets,1624.4737611923,Medium
+1248,Count Number of Nice Subarrays,1623.9443250479,Medium
+2365,Task Scheduler II,1622.7743864401,Medium
+2425,Bitwise XOR of All Pairings,1622.3970914116,Medium
+3132,Find the Integer Added to Array II,1620.1553565725,Medium
+1277,Count Square Submatrices with All Ones,1613.0429766636,Medium
+1670,Design Front Middle Back Queue,1610.1866391145,Medium
+962,Maximum Width Ramp,1607.80608595,Medium
+1123,Lowest Common Ancestor of Deepest Leaves,1607.0005715974,Medium
+1048,Longest String Chain,1599.2720584736,Medium
+930,Binary Subarrays With Sum,1591.5492530876,Medium
+893,Groups of Special-Equivalent Strings,1590.0883962313,Medium
+1415,The k-th Lexicographical String of All Happy Strings of Length n,1575.6324598387,Medium
+981,Time Based Key-Value Store,1574.7542247682,Medium
+1268,Search Suggestions System,1573.4042963622,Medium
+931,Minimum Falling Path Sum,1573.2701790739,Medium
+779,K-th Symbol in Grammar,1571.1721048101,Medium
+2044,Count Number of Maximum Bitwise-OR Subsets,1567.6884942977,Medium
+769,Max Chunks To Make Sorted,1566.2526716951,Medium
+1008,Construct Binary Search Tree from Preorder Traversal,1562.9802666517,Medium
+856,Score of Parentheses,1562.7212466716,Medium
+2461,Maximum Sum of Distinct Subarrays With Length K,1552.8935571247,Medium
+758,Bold Words in String,1547.0385279086,Medium
+1233,Remove Sub-Folders from the Filesystem,1544.8261365027,Medium
+1283,Find the Smallest Divisor Given a Threshold,1541.7840320661,Medium
+986,Interval List Intersections,1541.6944600975,Medium
+1209,Remove All Adjacent Duplicates in String II,1541.5405749918,Medium
+1382,Balance a Binary Search Tree,1540.5750839091,Medium
+1992,Find All Groups of Farmland,1539.2250193318,Medium
+2958,Length of Longest Subarray With at Most K Frequency,1535.3680469616,Medium
+865,Smallest Subtree with all the Deepest Nodes,1534.325005151,Medium
+3016,Minimum Number of Pushes to Type Word II,1533.5722750742,Medium
+1930,Unique Length-3 Palindromic Subsequences,1533.3376144199,Medium
+1400,Construct K Palindrome Strings,1530.495439788,Medium
+1726,Tuple with Same Product,1530.0343519239,Medium
+881,Boats to Save People,1529.7617243868,Medium
+2997,Minimum Number of Operations to Make Array XOR Equal to K,1524.5856276651,Medium
+3152,Special Array II,1523.2643084719,Medium
+904,Fruit Into Baskets,1516.4104902196,Medium
+1110,Delete Nodes And Return Forest,1511.3725353467,Medium
+2981,Find Longest Special Substring That Occurs Thrice I,1505.3120825678,Medium
+2104,Sum of Subarray Ranges,1504.2133321504,Medium
+2358,Maximum Number of Groups Entering a Competition,1502.5363677723,Medium
+1525,Number of Good Ways to Split a String,1499.7136257352,Medium
+998,Maximum Binary Tree II,1497.8880991093,Medium
+1208,Get Equal Substrings Within Budget,1496.9128643588,Medium
+3011,Find if Array Can Be Sorted,1496.6441112156,Medium
+2191,Sort the Jumbled Numbers,1496.1462748679,Medium
+2419,Longest Subarray With Maximum Bitwise AND,1495.5180147817,Medium
+2483,Minimum Penalty for a Shop,1494.500749598,Medium
+2658,Maximum Number of Fish in a Grid,1489.7210915287,Medium
+1314,Matrix Block Sum,1483.8137189709,Medium
+2501,Longest Square Streak in an Array,1479.9828219111,Medium
+2914,Minimum Number of Changes to Make Binary String Beautiful,1479.6908339113,Medium
+1545,Find Kth Bit in Nth Binary String,1479.4837595809,Medium
+1352,Product of the Last K Numbers,1473.7057465272,Medium
+897,Increasing Order Search Tree,1473.2523136772,Easy
+2265,Count Nodes Equal to Average of Subtree,1472.7864965062,Medium
+1361,Validate Binary Tree Nodes,1464.6895034875,Medium
+1910,Remove All Occurrences of a Substring,1460.9105672071,Medium
+2452,Words Within Two Edits of Dictionary,1459.7513584849,Medium
+2487,Remove Nodes From Linked List,1454.5942017003,Medium
+781,Rabbits in Forest,1453.1833769825,Medium
+2596,Check Knight Tour Configuration,1448.1865030721,Medium
+945,Minimum Increment to Make Array Unique,1448.1207963663,Medium
+2099,Find Subsequence of Length K With the Largest Sum,1447.0268321102,Easy
+1026,Maximum Difference Between Node and Ancestor,1446.4280778775,Medium
+763,Partition Labels,1443.0697629277,Medium
+836,Rectangle Overlap,1442.9468304752,Easy
+1094,Car Pooling,1441.4290319373,Medium
+1609,Even Odd Tree,1438.223135905,Medium
+1701,Average Waiting Time,1436.3892315914,Medium
+1025,Divisor Game,1435.3564963722,Easy
+994,Rotting Oranges,1432.9051050881,Medium
+1636,Sort Array by Increasing Frequency,1430.3429533629,Easy
+2924,Find Champion II,1430.3094955812,Medium
+1357,Apply Discount Every n Orders,1429.6349292399,Medium
+1845,Seat Reservation Manager,1428.6729861424,Medium
+1669,Merge In Between Linked Lists,1428.1443796872,Medium
+1315,Sum of Nodes with Even-Valued Grandparent,1426.948379305,Medium
+791,Custom Sort String,1423.5501543781,Medium
+1493,Longest Subarray of 1's After Deleting One Element,1423.0355763093,Medium
+1033,Moving Stones Until Consecutive,1421.2624065513,Medium
+1962,Remove Stones to Minimize the Total,1418.6847740057,Medium
+1052,Grumpy Bookstore Owner,1418.1401949854,Medium
+1652,Defuse the Bomb,1416.8961009909,Easy
+890,Find and Replace Pattern,1414.4918812526,Medium
+1985,Find the Kth Largest Integer in the Array,1414.4351202231,Medium
+1823,Find the Winner of the Circular Game,1412.3053230205,Medium
+1886,Determine Whether Matrix Can Be Obtained By Rotation,1407.0629410799,Easy
+2996,Smallest Missing Integer Greater Than Sequential Prefix Sum,1405.7482709086,Easy
+3101,Count Alternating Subarrays,1404.9707095328,Medium
+1700,Number of Students Unable to Eat Lunch,1404.1839222,Easy
+3066,Minimum Operations to Exceed Threshold Value II,1399.5303229631,Medium
+1071,Greatest Common Divisor of Strings,1397.8875115008,Easy
+2389,Longest Subsequence With Limited Sum,1387.7347071166,Easy
+1721,Swapping Nodes in a Linked List,1386.9203620297,Medium
+797,All Paths From Source to Target,1382.5129151601,Medium
+814,Binary Tree Pruning,1380.1541980647,Medium
+1013,Partition Array Into Three Parts With Equal Sum,1378.7570411077,Easy
+1288,Remove Covered Intervals,1375.0234414965,Medium
+1267,Count Servers that Communicate,1374.574900311,Medium
+1291,Sequential Digits,1373.8113453501,Medium
+1863,Sum of All Subset XOR Totals,1372.1152262488,Easy
+914,X of a Kind in a Deck of Cards,1370.6144908238,Easy
+1854,Maximum Population Year,1370.4186698287,Easy
+1608,Special Array With X Elements Greater Than or Equal X,1369.614440152,Easy
+2433,Find The Original Array of Prefix Xor,1366.6789652398,Medium
+2260,Minimum Consecutive Cards to Pick Up,1364.6787168645,Medium
+1120,Maximum Average Subtree,1361.8801013336,Medium
+1980,Find Unique Binary String,1361.6459603518,Medium
+1448,Count Good Nodes in Binary Tree,1360.2184128413,Medium
+746,Min Cost Climbing Stairs,1358.3561730566,Easy
+2090,K Radius Subarray Averages,1358.152613403,Medium
+2037,Minimum Number of Moves to Seat Everyone,1356.6925765299,Easy
+2579,Count Total Number of Colored Cells,1356.4450869217,Medium
+1331,Rank Transform of an Array,1355.9817184778,Easy
+2210,Count Hills and Valleys in an Array,1354.5231125217,Easy
+1029,Two City Scheduling,1348.0079390256,Medium
+1679,Max Number of K-Sum Pairs,1345.737168609,Medium
+1544,Make The String Great,1344.226133202,Easy
+1395,Count Number of Teams,1343.628913055,Medium
+784,Letter Case Permutation,1341.5076441361,Medium
+1399,Count Largest Group,1341.0476642293,Easy
+933,Number of Recent Calls,1337.8472367494,Easy
+1275,Find Winner on a Tic Tac Toe Game,1336.9494482313,Easy
+938,Range Sum of BST,1335.0295688697,Easy
+2270,Number of Ways to Split Array,1334.0516779626,Medium
+2373,Largest Local Values in a Matrix,1331.3935128035,Easy
+2073,Time Needed to Buy Tickets,1325.3607218257,Easy
+1344,Angle Between Hands of a Clock,1324.5696223867,Medium
+1752,Check if Array Is Sorted and Rotated,1324.5320836804,Easy
+2095,Delete the Middle Node of a Linked List,1324.3520304377,Medium
+1614,Maximum Nesting Depth of the Parentheses,1322.8302750313,Easy
+2130,Maximum Twin Sum of a Linked List,1317.9207508583,Medium
+1313,Decompress Run-Length Encoded List,1317.4638832497,Easy
+2109,Adding Spaces to a String,1315.1890809249,Medium
+2160,Minimum Sum of Four Digit Number After Splitting Digits,1314.2912238536,Easy
+1021,Remove Outermost Parentheses,1311.3495317884,Easy
+2058,Find the Minimum and Maximum Number of Nodes Between Critical Points,1310.9129840277,Medium
+1710,Maximum Units on a Truck,1309.8100518373,Easy
+2342,Max Sum of a Pair With Equal Sum of Digits,1308.9617729374,Medium
+2022,Convert 1D Array Into 2D Array,1307.3265298181,Easy
+1984,Minimum Difference Between Highest and Lowest of K Scores,1306.2821637677,Easy
+2657,Find the Prefix Common Array of Two Arrays,1304.1180812515,Medium
+1338,Reduce Array Size to The Half,1303.022570497,Medium
+1051,Height Checker,1303.0179795942,Easy
+1266,Minimum Time Visiting All Points,1302.7005460171,Easy
+1646,Get Maximum in Generated Array,1301.4027057843,Easy
+1877,Minimize Maximum Pair Sum in Array,1301.381757401,Medium
+1790,Check if One String Swap Can Make Strings Equal,1300.8009461582,Easy
+2287,Rearrange Characters to Make Target String,1299.8393735643,Easy
+953,Verifying an Alien Dictionary,1299.6035132992,Easy
+819,Most Common Word,1297.5338328524,Easy
+1598,Crawler Log Folder,1297.3006230632,Easy
+1539,Kth Missing Positive Number,1295.4970938463,Easy
+1769,Minimum Number of Operations to Move All Balls to Each Box,1294.7724244077,Medium
+3304,Find the K-th Character in String Game I,1288.7807259285,Easy
+993,Cousins in Binary Tree,1287.9002757199,Easy
+872,Leaf-Similar Trees,1287.8970301681,Easy
+2352,Equal Row and Column Pairs,1286.3841359213,Medium
+1047,Remove All Adjacent Duplicates In String,1286.3167937403,Easy
+860,Lemonade Change,1285.7282180721,Easy
+1481,Least Number of Unique Integers after K Removals,1284.3625733813,Medium
+2303,Calculate Amount Paid in Taxes,1283.6412252736,Easy
+2125,Number of Laser Beams in a Bank,1280.2203734882,Medium
+1002,Find Common Characters,1279.7669712099,Easy
+2807,Insert Greatest Common Divisors in Linked List,1279.0301521682,Medium
+2582,Pass the Pillow,1278.0092842613,Easy
+2558,Take Gifts From the Richest Pile,1276.7817742915,Easy
+824,Goat Latin,1271.7055549365,Easy
+2873,Maximum Value of an Ordered Triplet I,1270.0775640451,Easy
+2843,  Count Symmetric Integers,1269.8118442786,Easy
+1282,Group the People Given the Group Size They Belong To,1267.223591366,Medium
+3254,Find the Power of K-Size Subarrays I,1266.5261210323,Medium
+2785,Sort Vowels in a String,1266.5014127879,Medium
+2248,Intersection of Multiple Arrays,1264.4778916192,Easy
+1305,All Elements in Two Binary Search Trees,1260.1755576607,Medium
+1213,Intersection of Three Sorted Arrays,1259.1979660519,Easy
+896,Monotonic Array,1258.6719675401,Easy
+1309,Decrypt String from Alphabet to Integer Mapping,1257.679633165,Easy
+1732,Find the Highest Altitude,1256.6807087287,Easy
+2239,Find Closest Number to Zero,1256.0514740971,Easy
+3178,Find the Child Who Has the Ball After K Seconds,1255.54117313,Easy
+1945,Sum of Digits of String After Convert,1254.8626139269,Easy
+1161,Maximum Level Sum of a Binary Tree,1249.9086403595,Medium
+766,Toeplitz Matrix,1249.4294341104,Easy
+1903,Largest Odd Number in String,1248.8547072235,Easy
+2965,Find Missing and Repeated Values,1244.8064626533,Easy
+921,Minimum Add to Make Parentheses Valid,1242.4710735813,Medium
+1422,Maximum Score After Splitting a String,1237.7565585875,Easy
+2149,Rearrange Array Elements by Sign,1235.9216009709,Medium
+989,Add to Array-Form of Integer,1234.7692637513,Easy
+1492,The kth Factor of n,1231.999241335,Medium
+876,Middle of the Linked List,1231.6157956848,Easy
+1748,Sum of Unique Elements,1228.4824438011,Easy
+844,Backspace String Compare,1227.7906887239,Easy
+1346,Check If N and Its Double Exist,1225.3601348675,Easy
+3206,Alternating Groups I,1223.7257942998,Easy
+1408,String Matching in an Array,1223.3861903833,Easy
+1221,Split a String in Balanced Strings,1219.5284561367,Easy
+1299,Replace Elements with Greatest Element on Right Side,1219.4252907184,Easy
+2859,Sum of Values at Indices With K Set Bits,1218.1083231462,Easy
+1662,Check If Two String Arrays are Equivalent,1217.1184374247,Easy
+3105,Longest Strictly Increasing or Strictly Decreasing Subarray,1217.0003384199,Easy
+3005,Count Elements With Maximum Frequency,1216.9550221615,Easy
+2553,Separate the Digits in an Array,1216.612918849,Easy
+2176,Count Equal and Divisible Pairs in an Array,1215.7827321325,Easy
+2956,Find Common Elements Between Two Arrays,1214.542864891,Easy
+3042,Count Prefix and Suffix Pairs I,1214.2480880984,Easy
+973,K Closest Points to Origin,1213.8073621345,Medium
+1475,Final Prices With a Special Discount in a Shop,1212.2606422181,Easy
+1822,Sign of the Product of an Array,1209.6571020247,Easy
+941,Valid Mountain Array,1208.0130656905,Easy
+1380,Lucky Numbers in a Matrix,1207.7810914125,Easy
+2706,Buy Two Chocolates,1207.7491943483,Easy
+2485,Find the Pivot Integer,1207.3151378208,Easy
+2595,Number of Even and Odd Bits,1206.5675296817,Easy
+1160,Find Words That Can Be Formed by Characters,1205.6698455508,Easy
+1688,Count of Matches in Tournament,1203.1408035909,Easy
+2367,Number of Arithmetic Triplets,1203.0737869081,Easy
+2678,Number of Senior Citizens,1198.8420836551,Easy
+1200,Minimum Absolute Difference,1198.5705825982,Easy
+2529,Maximum Count of Positive Integer and Negative Integer,1195.9731842298,Easy
+1207,Unique Number of Occurrences,1195.7512695571,Easy
+2418,Sort the People,1193.0585534828,Easy
+1436,Destination City,1192.3167969426,Easy
+2769,Find the Maximum Achievable Number,1191.3681720998,Easy
+1122,Relative Sort Array,1188.6311093158,Easy
+2942,Find Words Containing Character,1182.2102562446,Easy
+852,Peak Index in a Mountain Array,1181.5839867359,Medium
+1287,Element Appearing More Than 25% In Sorted Array,1179.1495967491,Easy
+905,Sort Array By Parity,1178.4942541235,Easy
+1431,Kids With the Greatest Number of Candies,1176.4547272896,Easy
+1773,Count Items Matching a Rule,1174.8589329736,Easy
+1046,Last Stone Weight,1172.6819789183,Easy
+2427,Number of Common Factors,1172.0548998046,Easy
+2185,Counting Words With a Given Prefix,1167.1241589729,Easy
+796,Rotate String,1167.0749837258,Easy
+1832,Check if the Sentence Is Pangram,1166.78818332,Easy
+1768,Merge Strings Alternately,1166.5264284193,Easy
+2824,Count Pairs Whose Sum is Less than Target,1165.8838207286,Easy
+1446,Consecutive Characters,1165.4768151611,Easy
+2011,Final Value of Variable After Performing Operations,1165.2135167215,Easy
+771,Jewels and Stones,1164.8182315157,Easy
+1512,Number of Good Pairs,1160.8899403409,Easy
+1920,Build Array from Permutation,1160.4439395369,Easy
+2469,Convert the Temperature,1153.427255962,Easy
+3110,Score of a String,1152.2642983255,Easy
+1460,Make Two Arrays Equal by Reversing Sub-arrays,1151.5250329621,Easy
+1290,Convert Binary Number in a Linked List to Integer,1151.3534799042,Easy
+2413,Smallest Even Multiple,1144.9508874557,Easy
+1137,N-th Tribonacci Number,1142.8650731632,Easy
+1281,Subtract the Product and Sum of Digits of an Integer,1141.2363999461,Easy
+2894,Divisible and Non-divisible Sums Difference,1140.0534541481,Easy
+1295,Find Numbers with Even Number of Digits,1139.6630206282,Easy
+1351,Count Negative Numbers in a Sorted Matrix,1139.4248492279,Easy
+1929,Concatenation of Array,1132.6812943289,Easy
+977,Squares of a Sorted Array,1129.949090232,Easy
+1480,Running Sum of 1d Array,1104.7359028407,Easy
+1108,Defanging an IP Address,1084.1319467318,Easy

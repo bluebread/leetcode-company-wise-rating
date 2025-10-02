@@ -1,0 +1,49 @@
+ID,Title,Rating,Difficulty
+956,Tallest Billboard,2381.479024858,Hard
+1125,Smallest Sufficient Team,2250.9318291559,Hard
+898,Bitwise ORs of Subarrays,2133.1003195919,Medium
+1368,Minimum Cost to Make at Least One Valid Path in a Grid,2068.806637566,Hard
+1751,Maximum Number of Events That Can Be Attended II,2040.5621123027,Hard
+805,Split Array With Same Average,1982.5085994817,Hard
+1745,Palindrome Partitioning IV,1924.964639491,Hard
+1838,Frequency of the Most Frequent Element,1876.3611046625,Medium
+1514,Path with Maximum Probability,1846.4077077642,Medium
+1497,Check If Array Pairs Are Divisible by k,1787.2310751136,Medium
+875,Koko Eating Bananas,1765.5654059263,Medium
+2563,Count the Number of Fair Pairs,1720.7470612766,Medium
+1004,Max Consecutive Ones III,1655.6433885989,Medium
+2423,Remove Letter To Equalize Frequency,1648.3540381514,Easy
+2461,Maximum Sum of Distinct Subarrays With Length K,1552.8935571247,Medium
+1910,Remove All Occurrences of a Substring,1460.9105672071,Medium
+2099,Find Subsequence of Length K With the Largest Sum,1447.0268321102,Easy
+1025,Divisor Game,1435.3564963722,Easy
+1636,Sort Array by Increasing Frequency,1430.3429533629,Easy
+3066,Minimum Operations to Exceed Threshold Value II,1399.5303229631,Medium
+3330,Find the Original Typed String I,1338.2680180575,Easy
+2373,Largest Local Values in a Matrix,1331.3935128035,Easy
+1752,Check if Array Is Sorted and Rotated,1324.5320836804,Easy
+2095,Delete the Middle Node of a Linked List,1324.3520304377,Medium
+3163,String Compression III,1311.9656823665,Medium
+3417,Zigzag Grid Traversal With Skip,1290.1726293694,Easy
+1572,Matrix Diagonal Sum,1280.2941647587,Easy
+2006,Count Number of Pairs With Absolute Difference K,1271.7726574892,Easy
+2520,Count the Digits That Divide a Number,1260.8697515006,Easy
+1732,Find the Highest Altitude,1256.6807087287,Easy
+766,Toeplitz Matrix,1249.4294341104,Easy
+2481,Minimum Cuts to Divide a Circle,1246.0341186297,Easy
+921,Minimum Add to Make Parentheses Valid,1242.4710735813,Medium
+1492,The kth Factor of n,1231.999241335,Medium
+876,Middle of the Linked List,1231.6157956848,Easy
+1800,Maximum Ascending Subarray Sum,1229.1709574783,Easy
+1748,Sum of Unique Elements,1228.4824438011,Easy
+852,Peak Index in a Mountain Array,1181.5839867359,Medium
+796,Rotate String,1167.0749837258,Easy
+1768,Merge Strings Alternately,1166.5264284193,Easy
+1512,Number of Good Pairs,1160.8899403409,Easy
+1365,How Many Numbers Are Smaller Than the Current Number,1152.1377893605,Easy
+3065,Minimum Operations to Exceed Threshold Value I,1149.7692944931,Easy
+1137,N-th Tribonacci Number,1142.8650731632,Easy
+2798,Number of Employees Who Met the Target,1142.0341823205,Easy
+3190,Find Minimum Operations to Make All Elements Divisible by Three,1139.54127323,Easy
+1455,Check If a Word Occurs As a Prefix of Any Word in a Sentence,1125.575238274,Easy
+1480,Running Sum of 1d Array,1104.7359028407,Easy

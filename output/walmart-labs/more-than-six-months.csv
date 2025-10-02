@@ -1,0 +1,32 @@
+ID,Title,Rating,Difficulty
+1977,Number of Ways to Separate Numbers,2817.267212602,Hard
+2071,Maximum Number of Tasks You Can Assign,2648.1748409542,Hard
+2179,Count Good Triplets in an Array,2272.4412003208,Hard
+2449,Minimum Number of Operations to Make Arrays Similar,2076.0155978787,Hard
+1799,Maximize Score After N Operations,2072.7264178313,Hard
+1235,Maximum Profit in Job Scheduling,2022.8520613737,Hard
+2472,Maximum Number of Non-overlapping Palindrome Substrings,2013.4354344791,Hard
+1238,Circular Permutation in Binary Representation,1774.8764591297,Medium
+875,Koko Eating Bananas,1765.5654059263,Medium
+2406,Divide Intervals Into Minimum Number of Groups,1713.3954468582,Medium
+767,Reorganize String,1681.3263732456,Medium
+863,All Nodes Distance K in Binary Tree,1663.1853149056,Medium
+1249,Minimum Remove to Make Valid Parentheses,1657.1231739081,Medium
+1004,Max Consecutive Ones III,1655.6433885989,Medium
+1248,Count Number of Nice Subarrays,1623.9443250479,Medium
+2541,Minimum Operations to Make Array Equal II,1619.505461912,Medium
+2461,Maximum Sum of Distinct Subarrays With Length K,1552.8935571247,Medium
+881,Boats to Save People,1529.7617243868,Medium
+904,Fruit Into Baskets,1516.4104902196,Medium
+1636,Sort Array by Increasing Frequency,1430.3429533629,Easy
+1052,Grumpy Bookstore Owner,1418.1401949854,Medium
+841,Keys and Rooms,1412.2790156634,Medium
+3179,Find the N-th Value After K Seconds,1369.0113807552,Medium
+2390,Removing Stars From a String,1347.8521638635,Medium
+3090,Maximum Length Substring With Two Occurrences,1329.4732452623,Easy
+1282,Group the People Given the Group Size They Belong To,1267.223591366,Medium
+921,Minimum Add to Make Parentheses Valid,1242.4710735813,Medium
+876,Middle of the Linked List,1231.6157956848,Easy
+3005,Count Elements With Maximum Frequency,1216.9550221615,Easy
+1486,XOR Operation in an Array,1180.923623906,Easy
+977,Squares of a Sorted Array,1129.949090232,Easy
